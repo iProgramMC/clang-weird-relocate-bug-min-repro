@@ -16,9 +16,3 @@ uintptr_t RtlGetImageBase()
 	uintptr_t AddressRT = (uintptr_t) _DYNAMIC;
 	return AddressRT - AddressLT;
 }
-
-NO_RETURN
-void EntryPoint(UNUSED void* Peb)
-{
-	while (1);
-}

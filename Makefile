@@ -1,6 +1,6 @@
 CC = clang-22
 CFLAGS = -O3 -target i686-elf -fPIC
-LDFLAGS = -target i686-elf -nostdlib -fPIC -Bsymbolic -shared -e EntryPoint
+LDFLAGS = -target i686-elf -nostdlib -fPIC -Bsymbolic -shared
 SRCS = reloc.c
 OBJS = $(patsubst %.c,build/%.o,$(SRCS))
 
